@@ -1,0 +1,8 @@
+{
+  "appId": "com.outbound.arrowpuzzle",
+  "appName": "Outbound",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#2a1660"
+  }
+}

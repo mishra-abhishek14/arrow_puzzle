@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Outbound</string>
+    <string name="title_activity_main">Outbound</string>
+    <string name="package_name">com.outbound.arrowpuzzle</string>
+    <string name="custom_url_scheme">com.outbound.arrowpuzzle</string>
+</resources>
